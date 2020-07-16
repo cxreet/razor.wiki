@@ -8,3 +8,5 @@ To run the container, run `sudo docker run --rm -it chenxiong/razor:0.01`.
 # Try a simple demo without applying heuristics following instructions [here](https://github.com/cxreet/razor/wiki/A-Simple-Demo-Without-Heuristics).
 
 # Try a simple demo with applying heuristics following instructions [here](https://github.com/cxreet/razor/wiki/A-Simple-Demo-With-Heuristics).
+
+# Do the exercises following instructions [here](https://github.com/cxreet/razor/wiki/Exercises).
