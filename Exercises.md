@@ -30,3 +30,23 @@ The following are an example to get the code reduction rates (CRRs) and the numb
     * Calculate the CRR : `python -c "print (old_size-new_size)/float(old_size)"`
     ![](https://github.com/cxreet/razor/blob/master/screenshots/12.png)
     * As we can see, <u> the CRR without applying any heuristics is **62.4%** </u>.
+5. Apply heuristic **zCode**:
+    * `python run_razor.py extend_debloat 1`
+    * Get failed cases when running the new debloated binary: `python run_razor.py test | grep "Floating point"`
+![](https://github.com/cxreet/razor/blob/master/screenshots/13.png)
+    * As we can see, <u> there are **5** failed testing inputs with applying heuristic **zCode**. </u>
+    * Get the code size of the original binary : `python ../../../tools/get_code_size.py ./bzip2.orig`
+    * Get the code size of the debloated binary : `python ../../../tools/get_code_size.py ./bzip2.orig_temp/bzip2.orig.debloated`
+    * Calculate the CRR : `python -c "print (old_size-new_size)/float(old_size)"`
+    ![](https://github.com/cxreet/razor/blob/master/screenshots/14.png)
+    * As we can see, <u> the CRR with applying heuristics **zCode** is **62.4%** </u>.
+6. Apply heuristic **zCall**:
+    * `python run_razor.py extend_debloat 2`
+    * Get failed cases when running the new debloated binary: `python run_razor.py test | grep "Floating point"`
+![](https://github.com/cxreet/razor/blob/master/screenshots/15.png)
+    * As we can see, <u> there are **1** failed testing inputs with applying heuristic **zCall**. </u>
+    * Get the code size of the original binary : `python ../../../tools/get_code_size.py ./bzip2.orig`
+    * Get the code size of the debloated binary : `python ../../../tools/get_code_size.py ./bzip2.orig_temp/bzip2.orig.debloated`
+    * Calculate the CRR : `python -c "print (old_size-new_size)/float(old_size)"`
+    ![](https://github.com/cxreet/razor/blob/master/screenshots/16.png)
+    * As we can see, <u> the CRR with applying heuristics **zCall** is **59.9%** </u>.
