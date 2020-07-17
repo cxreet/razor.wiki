@@ -59,4 +59,4 @@ The following are an example to get the code reduction rates (CRRs) and the numb
     * Get the code size of the debloated binary : `python ../../../tools/get_code_size.py ./bzip2.orig_temp/bzip2.orig.debloated`
     * Calculate the CRR : `python -c "print (old_size-new_size)/float(old_size)"`
     ![](https://github.com/cxreet/razor/blob/master/screenshots/18.png)
-    * As we can see, <u> the CRR with applying heuristics **zLib** is **14.8%** </u>.
+    * As we can see, <u> the CRR with applying heuristics **zLib** is **24.8%** </u>.
