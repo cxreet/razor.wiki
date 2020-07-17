@@ -24,4 +24,9 @@ The following are an example to get the code reduction rates (CRRs) and the numb
     * To focus on the failed cases with `Floating point exception` : `python run_razor.py test | grep "Floating point exception"`
 ![](https://github.com/cxreet/razor/blob/master/screenshots/11.png)
     * As we can see, <u> there are **6** failed testing inputs without applying any heuristics. </u>
-4. 
+4. Get CRR:
+    * Get the code size of the original binary : `python ../../../tools/get_code_size.py ./bzip2.orig`
+    * Get the code size of the debloated binary : `python ../../../tools/get_code_size.py ./bzip2.orig_temp/bzip2.orig.debloated`
+    * Calculate the CRR : `python -c "print (old_size-new_size)/float(old_size)"`
+    ![](https://github.com/cxreet/razor/blob/master/screenshots/12.png)
+    * As we can see, <u> the CRR without applying any heuristics is **62.4%** </u>.
