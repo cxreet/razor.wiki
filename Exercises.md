@@ -70,3 +70,5 @@ The following are an example to get the code reduction rates (CRRs) and the numb
     * Calculate the CRR : `python -c "print (old_size-new_size)/float(old_size)"`
     ![](https://github.com/cxreet/razor/blob/master/screenshots/20.png)
     * As we can see, <u> the CRR with applying heuristics **zFunc** is **24.8%** </u>.
+9. So the CRRs and the numbers of failed testing inputs for **bzip2** are:
+![](https://github.com/cxreet/razor/blob/master/screenshots/21.png)
