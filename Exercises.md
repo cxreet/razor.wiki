@@ -1,4 +1,4 @@
-There are 10 programs under directory _/root/workspace/razor/benchmarks/core-utilities_. For each program, run Razor with/without applying heuristics to get the results: (1) code reduction rate; (2) number of failed testing inputs.
+There are 10 programs under directory _/root/workspace/razor/benchmarks/core-utilities_. For each program, run Razor with/without applying heuristics to get the results: (1) code reduction rate (CRR); (2) number of failed testing inputs.
 
 Let's take **bzip2** as an example.
 ![](https://github.com/cxreet/razor/blob/master/screenshots/10.png)
@@ -16,3 +16,12 @@ Let's take **bzip2** as an example.
     * `test` : Run the debloated binary with the inputs under _test_.
     * `extend_debloat [1|2|3|4]` : Use heuristics (1 &#8594; **zCode**, 2 &#8594; **zCall**, 3 &#8594; **zLib**, 4 &#8594; **zFunc**) to extend the merged log (i.e., _%program-trace.log_) and debloat the binary (i.e., dumping the executed instruction, instrumentation, rewriting the binary). The newly debloated binary would overwrite _%program.orig_temp/%program.orig.debloated_.
     * `clean` : Clean the outputs under current directory.
+
+The following are an example to get the code reduction rates (CRRs) and the numbers of failed testing inputs for **bzip2**.
+1. Run and trace the binary with inputs under _train_ : `python run_razor.py train`.
+2. Debloat the binary without applying heuristics : `python run_razor.py debloat`.
+3. Run the debloated binary with inputs under _test_ : `python run_razor.py test`.
+    * To focus on the failed cases with `Floating point exception` : `python run_razor.py test | grep "Floating point exception"`
+![](https://github.com/cxreet/razor/blob/master/screenshots/11.png)
+    * As we can see, <u> there are **6** failed testing inputs without applying any heuristics. </u>
+4. 
