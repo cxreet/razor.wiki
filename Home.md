@@ -11,4 +11,4 @@ To run the container, run `sudo docker run --rm -it chenxiong/razor:0.01`.
 
 # Evaluate the core-utilities programs following instructions [here](https://github.com/cxreet/razor/wiki/Exercises).
 
-# To access the SSSS'20 tutorial slides [here](https://github.com/cxreet/razor/blob/master/docs/ONR-SSSS_%20Razor.pdf).
+# To access the SSSS'20 tutorial slides [here](https://github.com/cxreet/razor/blob/master/docs/ONR-SSSS_Razor.pdf).
